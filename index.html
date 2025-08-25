@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase - E-Commerce</title>
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#" class="text-2xl font-extrabold bg-gradient-to-r from-blue-600 to-pink-500 bg-clip-text text-transparent">
+        ShopEase
+      </a>
+
+      <!-- Links -->
+      <nav class="hidden md:flex space-x-8 font-medium">
+        <a href="#" class="text-gray-700 hover:text-pink-500 hover:underline underline-offset-4">Home</a>
+        <a href="#" class="text-gray-700 hover:text-pink-500 hover:underline underline-offset-4">Shop</a>
+        <a href="#" class="text-gray-700 hover:text-pink-500 hover:underline underline-offset-4">Deals</a>
+        <a href="#" class="text-gray-700 hover:text-pink-500 hover:underline underline-offset-4">Contact</a>
+      </nav>
+
+      <!-- Search + Cart -->
+      <div class="flex items-center space-x-6">
+        <!-- Search -->
+        <div class="hidden md:flex items-center bg-gray-100 rounded-full px-3 py-1 shadow-sm focus-within:ring-2 focus-within:ring-pink-400">
+          <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" placeholder="Search..." 
+            class="bg-transparent border-none focus:outline-none px-2 w-40 text-sm">
+        </div>
+        <!-- Cart -->
+        <a href="#" class="relative">
+          <svg class="w-7 h-7 text-gray-600 hover:text-pink-500 transition" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path d="M3 3h18l-1.5 9h-15z"></path>
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="18" cy="21" r="1"></circle>
+          </svg>
+          <span class="absolute -top-2 -right-2 bg-pink-500 text-white text-xs px-1.5 rounded-full shadow-md">3</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative bg-gradient-to-r from-blue-600 via-purple-600 to-pink-500 text-white">
+    <div class="container mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-2 items-center gap-12">
+      
+      <!-- Text Content -->
+      <div class="fade-in-up">
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6 drop-shadow-lg">
+          Upgrade Your Lifestyle<br> With ShopEase
+        </h1>
+        <p class="text-lg md:text-xl mb-8 text-gray-100 fade-in-up-delay">
+          Discover premium fashion, gadgets, and exclusive deals — delivered straight to your door.
+        </p>
+        <div class="flex space-x-4 fade-in-up-delay2">
+          <a href="#products"
+            class="bg-white text-pink-600 px-6 py-3 rounded-xl font-bold shadow-lg hover:bg-gray-100 transition transform hover:scale-105">
+            Shop Now
+          </a>
+          <a href="#"
+            class="border border-white px-6 py-3 rounded-xl font-semibold hover:bg-white hover:text-blue-600 transition transform hover:scale-105">
+            Learn More
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Image -->
+      <div class="flex justify-center md:justify-end fade-in-up-delay">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80"
+            alt="Shopping Bags"
+            class="rounded-3xl shadow-2xl w-full max-w-md transform hover:scale-105 transition duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent rounded-3xl"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Cards Section -->
+  <section id="products" class="py-20 bg-gray-50">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-12 bg-gradient-to-r from-blue-600 to-pink-500 bg-clip-text text-transparent">
+        Featured Products
+      </h2>
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        
+        <!-- Card -->
+        <div class="bg-white rounded-2xl shadow-md p-5 hover:shadow-xl transition transform hover:-translate-y-2 fade-in-up relative">
+          <span class="absolute top-4 left-4 bg-pink-500 text-white text-xs px-2 py-1 rounded-full">Free Shipping</span>
+          <img src="https://images.unsplash.com/photo-1600185365228-7c1b0a7a6f64?auto=format&fit=crop&w=400&q=80" alt="Smart Watch"
+            class="rounded-xl mb-4 w-full h-56 object-cover">
+          <h3 class="text-lg font-semibold">Smart Watch</h3>
+          <p class="text-pink-600 font-bold text-xl mt-2">$199</p>
+          <button class="mt-4 w-full bg-gradient-to-r from-blue-600 to-pink-500 text-white py-2 rounded-xl font-medium hover:opacity-90 transition">
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Card -->
+        <div class="bg-white rounded-2xl shadow-md p-5 hover:shadow-xl transition transform hover:-translate-y-2 fade-in-up relative">
+          <span class="absolute top-4 left-4 bg-pink-500 text-white text-xs px-2 py-1 rounded-full">Free Shipping</span>
+          <img src="https://images.unsplash.com/photo-1581291519195-ef11498d1cf5?auto=format&fit=crop&w=400&q=80" alt="Headphones"
+            class="rounded-xl mb-4 w-full h-56 object-cover">
+          <h3 class="text-lg font-semibold">Wireless Headphones</h3>
+          <p class="text-pink-600 font-bold text-xl mt-2">$149</p>
+          <button class="mt-4 w-full bg-gradient-to-r from-blue-600 to-pink-500 text-white py-2 rounded-xl font-medium hover:opacity-90 transition">
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Card -->
+        <div class="bg-white rounded-2xl shadow-md p-5 hover:shadow-xl transition transform hover:-translate-y-2 fade-in-up relative">
+          <span class="absolute top-4 left-4 bg-pink-500 text-white text-xs px-2 py-1 rounded-full">Free Shipping</span>
+          <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=80" alt="Sneakers"
+            class="rounded-xl mb-4 w-full h-56 object-cover">
+          <h3 class="text-lg font-semibold">Stylish Sneakers</h3>
+          <p class="text-pink-600 font-bold text-xl mt-2">$129</p>
+          <button class="mt-4 w-full bg-gradient-to-r from-blue-600 to-pink-500 text-white py-2 rounded-xl font-medium hover:opacity-90 transition">
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Card -->
+        <div class="bg-white rounded-2xl shadow-md p-5 hover:shadow-xl transition transform hover:-translate-y-2 fade-in-up relative">
+          <span class="absolute top-4 left-4 bg-pink-500 text-white text-xs px-2 py-1 rounded-full">Free Shipping</span>
+          <img src="https://images.unsplash.com/photo-1585386959984-a4155226f90d?auto=format&fit=crop&w=400&q=80" alt="Handbag"
+            class="rounded-xl mb-4 w-full h-56 object-cover">
+          <h3 class="text-lg font-semibold">Leather Handbag</h3>
+          <p class="text-pink-600 font-bold text-xl mt-2">$89</p>
+          <button class="mt-4 w-full bg-gradient-to-r from-blue-600 to-pink-500 text-white py-2 rounded-xl font-medium hover:opacity-90 transition">
+            Add to Cart
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t py-8 mt-12">
+    <div class="container mx-auto px-6 flex flex-col md:flex-row items-center justify-between">
+      <p class="text-gray-600">© 2025 ShopEase. All rights reserved.</p>
+      <div class="flex space-x-4 mt-4 md:mt-0">
+        <a href="#" class="text-gray-500 hover:text-pink-500 transition">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.26 4.26 0 001.88-2.35 8.59 8.59 0 01-2.72 1.04A4.24 4.24 0 0016 4c-2.34 0-4.24 1.9-4.24 4.24 0 .33.04.65.1.95A12.06 12.06 0 013 5.1a4.24 4.24 0 001.31 5.65 4.19 4.19 0 01-1.92-.53v.05c0 2.06 1.46 3.77 3.4 4.16-.36.1-.75.15-1.15.15-.28 0-.55-.03-.82-.08.55 1.72 2.15 2.97 4.05 3a8.52 8.52 0 01-5.28 1.82c-.34 0-.67-.02-1-.06A12.03 12.03 0 008.29 21c7.55 0 11.68-6.26 11.68-11.68 0-.18 0-.36-.01-.53A8.33 8.33 0 0022.46 6z"/>
+          </svg>
+        </a>
+        <a href="#" class="text-gray-500 hover:text-pink-500 transition">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.86 7.94 9.8v-6.93H7.9V12h2.04V9.8c0-2.02 1.2-3.13 3.04-3.13.88 0 1.8.16 1.8.16v1.98h-1.01c-.99 0-1.3.62-1.3 1.25V12h2.21l-.35 2.87h-1.86v6.93C18.56 20.86 22 16.84 22 12z"/>
+          </svg>
+        </a>
+        <a href="#" class="text-gray-500 hover:text-pink-500 transition">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M21 7.5a8.38 8.38 0 01-2.36.65 4.11 4.11 0 001.8-2.27 8.22 8.22 0 01-2.6.99A4.13 4.13 0 0015.5 6a4.13 4.13 0 00-4.12 4.12c0 .32.04.64.1.94a11.7 11.7 0 01-8.5-4.3 4.13 4.13 0 001.28 5.5 4.08 4.08 0 01-1.86-.52v.05c0 2.02 1.43 3.72 3.32 4.1a4.1 4.1 0 01-1.85.07 4.13 4.13 0 003.85 2.86A8.28 8.28 0 013 19.5 11.7 11.7 0 0010.29 22c6.95 0 10.76-5.76 10.76-10.76 0-.16 0-.31-.01-.46A7.55 7.55 0 0021 7.5z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+<script src="https://cdn.tailwindcss.com"></script>
+</html>
